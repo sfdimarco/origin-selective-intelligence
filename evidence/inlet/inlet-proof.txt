@@ -1,0 +1,22 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+SHA-256 Inlet.lean 3DBCE256A2078F2B10B2DCC353EE44B2FD1B36F9792B76F1A3BA8D381A151177
+lean -j 1 -M 144 Inlet.lean
+'Inlet.parent_rule' does not depend on any axioms
+'Inlet.exact_descent' does not depend on any axioms
+'Inlet.reader_iff' does not depend on any axioms
+'Inlet.silent_branch' does not depend on any axioms
+'Inlet.count_bound' does not depend on any axioms
+'Inlet.census' does not depend on any axioms
+'Inlet.homogeneous' does not depend on any axioms
+'Inlet.extinction' does not depend on any axioms
+'Inlet.absorbing' does not depend on any axioms
+'Inlet.loss' does not depend on any axioms
+'Inlet.fixation' does not depend on any axioms
+'Inlet.zero_is_ambiguous' does not depend on any axioms
+'Inlet.one_founder' does not depend on any axioms
+'Inlet.switch_tracks_mark' does not depend on any axioms
+'Inlet.first_bound' does not depend on any axioms
+'Inlet.rank_edge' does not depend on any axioms
+'Inlet.grid_window' does not depend on any axioms
+'Inlet.window_size' does not depend on any axioms
+'Inlet.unique_position' does not depend on any axioms

@@ -1,0 +1,4 @@
+# Preserve the exact bytes referenced in SHA256SUMS on every platform.
+* -text
+*.png binary
+*.mp4 binary

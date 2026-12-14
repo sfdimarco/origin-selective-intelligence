@@ -1,0 +1,23 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+lean -j 1 audit/Proofs.lean
+'OriginAudit.gate_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.gate_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.alias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.only_alias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.unique197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.read_counts' depends on axioms: [Lean.ofReduceBool]
+'OriginAudit.step_balance' depends on axioms: [Classical.choice, propext, Quot.sound]
+'OriginAudit.trace_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.credit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.spill_at_65' depends on axioms: [Lean.ofReduceBool]
+'OriginAudit.substitution' depends on axioms: [Classical.choice, propext, Quot.sound]
+'OriginAudit.limits' depends on axioms: [Classical.choice, propext, Quot.sound]
+'OriginAudit.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.thresholds' depends on axioms: [Classical.choice, propext, Quot.sound]
+'OriginAudit.first_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.scored_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.reduction' depends on axioms: [Classical.choice, propext, Quot.sound]
+'OriginAudit.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginAudit.boundary' does not depend on any axioms
+'OriginAudit.pooled' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+exit 0

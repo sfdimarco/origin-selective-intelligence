@@ -1,0 +1,57 @@
+{
+  "generator": "xorshift32 (13,17,5)",
+  "families": [
+    {
+      "name": "native schedule",
+      "seed": 1,
+      "cases": 512
+    },
+    {
+      "name": "thermal edge and ancestry",
+      "seed": 2,
+      "cases": 24
+    },
+    {
+      "name": "periodic deposition and zero net force",
+      "seed": 3,
+      "cases": 32
+    },
+    {
+      "name": "wide variance and affine scaling",
+      "seed": 4,
+      "cases": 128
+    },
+    {
+      "name": "interference complement and path records",
+      "seed": 5,
+      "cases": 24
+    },
+    {
+      "name": "unitary, CHSH and read isolation",
+      "seed": 6,
+      "cases": 64
+    },
+    {
+      "name": "op limit and recipient match classes",
+      "seed": 7,
+      "cases": 2048
+    },
+    {
+      "name": "chronology and tampering",
+      "seed": 8,
+      "cases": 26
+    },
+    {
+      "name": "source tag loss despite restored values",
+      "seed": 9,
+      "cases": 32
+    },
+    {
+      "name": "paired energy, noise and detached probes",
+      "seed": 10,
+      "cases": 12
+    }
+  ],
+  "forgedChronologies": 100,
+  "scenarios": 2902
+}

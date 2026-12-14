@@ -1,0 +1,14 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+lean -j 1 quantum/Lineage.lean
+Columns: parent child steps maxPC fetch9 copyFrom9 recipient[9] tag[9]
+"[(301, 269, 144, 6, 0, 2, 6, 9),\n (269, 270, 144, 6, 0, 2, 9, 9),\n (270, 238, 144, 6, 0, 2, 9, 9),\n (238, 206, 144, 6, 0, 2, 9, 9),\n (206, 174, 144, 6, 0, 2, 9, 9)]"
+'Lineage.five_detached_pairs' depends on axioms: [propext, Lean.ofReduceBool]
+'Lineage.single_substitution' depends on axioms: [propext, Lean.ofReduceBool]
+'Lineage.inherited_not_fetched' depends on axioms: [propext, Lean.ofReduceBool]
+'Lineage.one_attempt' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Lineage.preserve_balance' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Lineage.final_fuel' depends on axioms: [propext, Lean.ofReduceBool]
+'Lineage.observed_gain' depends on axioms: [propext, Lean.ofReduceBool]
+(256, 16)
+'Lineage.reversed_at_147' depends on axioms: [propext, Lean.ofReduceBool]
+exit 0

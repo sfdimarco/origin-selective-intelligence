@@ -1,0 +1,20 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+SHA-256 Shoal.lean 69C91D34502A0E831DAD0FD3968DFB6A8B562737A7D2FC681ABB4EACA8B92A98
+lean -j 1 -M 144 Shoal.lean
+'Shoal.fee_threshold' does not depend on any axioms
+'Shoal.same_fee' does not depend on any axioms
+'Shoal.one_extra' does not depend on any axioms
+'Shoal.reproduction_limit' does not depend on any axioms
+'Shoal.rescued_hits' does not depend on any axioms
+'Shoal.first_or_fallback' does not depend on any axioms
+'Shoal.six_orders' does not depend on any axioms
+'Shoal.preference_gain' does not depend on any axioms
+'Shoal.report_example' does not depend on any axioms
+'Shoal.report_value' does not depend on any axioms
+'Shoal.replaced_target' does not depend on any axioms
+'Shoal.survivors' does not depend on any axioms
+'Shoal.disabled_newborn' does not depend on any axioms
+'Shoal.direct_only' does not depend on any axioms
+'Shoal.meaning_preserved' does not depend on any axioms
+'Shoal.one_hop' does not depend on any axioms
+'Shoal.ranking_witness' does not depend on any axioms

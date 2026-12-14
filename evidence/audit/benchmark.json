@@ -1,0 +1,139 @@
+{
+  "node": "v24.14.1",
+  "platform": "win32",
+  "arch": "x64",
+  "baseline": "77d33e46c82079ae561dea1f2c82c155b956057c44e5dd0ba20737678e780967",
+  "sources": {
+    "../engine.js": "e1cc03a47739cd15cf401c153cede512d506a5a867c67ef0e040520f673c0961",
+    "../field.js": "bcf0c183a904267102a8741174a11c74252cdbfa9f177038b7b3ca0f4821e1a8",
+    "../soup.js": "720b6df92e238d1ee6052b023482a44d6867c769e244d467c77569be858e42ee",
+    "wave.js": "896231a0c36ef65349bbbd363a5d45b67af1a59150a502d6f353132db02e7316",
+    "spin.js": "07a4ac88cbdea67b78833c0e8380d5b2a89e24587d9b1ef108b125aeb40fe352",
+    "ecology.js": "c74106b7a4fb9d9e5770e361a239856219d7feaddbccaca6b8a74609a53149a3",
+    "system.js": "28108a92ac694222ad25e4d6dbc060ec3580df9bd943be71c87ea9acd7ae95ed",
+    "parent.json": "d76e4659651af9a6b1c8d206a716dc12c4f64f645de9ecae3fb82c6d80200097",
+    "pulse.geo": "98683f4c0bd62d13cfaa341d5631f034ac7a2fde991fc57615533717376de5c5",
+    "habitat.geo": "8de3ba288b291cb70790e72b24a65c1d036159a9fbc8c419f904b1880ce86537",
+    "../audit/geo.wasm": "69e68fcf0daf91c9008fc6d2e17781b68a8af2f47cf337e6e1262fe598e1dfec"
+  },
+  "seed": 27,
+  "qubits": 12,
+  "unit": "ms",
+  "measurements": [
+    {
+      "ticks": 250000,
+      "order": "old first",
+      "hash": "2dd7b21e",
+      "before": {
+        "total": 1802.2839000000001,
+        "habitat": 1725.9914999999996,
+        "prepare": 39.69240000000002,
+        "report": 36.600000000000364
+      },
+      "after": {
+        "total": 851.6033000000002,
+        "habitat": 773.5108,
+        "prepare": 34.440200000000004,
+        "report": 43.652300000000196
+      },
+      "ratio": 2.116342080872631
+    },
+    {
+      "ticks": 250000,
+      "order": "new first",
+      "hash": "2dd7b21e",
+      "before": {
+        "total": 1886.8192999999992,
+        "habitat": 1761.2014,
+        "prepare": 77.86849999999959,
+        "report": 47.749399999999696
+      },
+      "after": {
+        "total": 814.8831000000005,
+        "habitat": 734.8153000000002,
+        "prepare": 33.260099999999966,
+        "report": 46.807700000000295
+      },
+      "ratio": 2.3154478231294746
+    },
+    {
+      "ticks": 250000,
+      "order": "old first",
+      "hash": "2dd7b21e",
+      "before": {
+        "total": 1839.7330999999995,
+        "habitat": 1764.7142000000003,
+        "prepare": 33.461599999999635,
+        "report": 41.557299999999486
+      },
+      "after": {
+        "total": 826.4797999999992,
+        "habitat": 758.0847999999996,
+        "prepare": 32.63670000000002,
+        "report": 35.75829999999951
+      },
+      "ratio": 2.2259867694286073
+    },
+    {
+      "ticks": 250000,
+      "order": "new first",
+      "hash": "2dd7b21e",
+      "before": {
+        "total": 2111.6962000000003,
+        "habitat": 1984.3829999999998,
+        "prepare": 64.59789999999884,
+        "report": 62.71530000000166
+      },
+      "after": {
+        "total": 777.8145999999997,
+        "habitat": 702.028400000001,
+        "prepare": 38.253099999999904,
+        "report": 37.53309999999874
+      },
+      "ratio": 2.714909439858806
+    },
+    {
+      "ticks": 250000,
+      "order": "old first",
+      "hash": "2dd7b21e",
+      "before": {
+        "total": 1904.9038999999993,
+        "habitat": 1816.6527000000006,
+        "prepare": 48.221299999999246,
+        "report": 40.02989999999954
+      },
+      "after": {
+        "total": 836.5293999999994,
+        "habitat": 777.4362000000001,
+        "prepare": 24.712100000000646,
+        "report": 34.381099999998696
+      },
+      "ratio": 2.2771511676696607
+    }
+  ],
+  "medianRatios": {
+    "total": 2.2829587607585826,
+    "habitat": 2.327858572022551,
+    "prepare": 1.4498242639077843,
+    "report": 1.1072173628077853
+  },
+  "full": {
+    "ticks": 2000000,
+    "order": "new first",
+    "hash": "f6826474",
+    "before": {
+      "total": 14219.051500000009,
+      "habitat": 14087.210300000002,
+      "prepare": 61.81800000000294,
+      "report": 70.02320000000327
+    },
+    "after": {
+      "total": 5332.933000000001,
+      "habitat": 5279.217699999999,
+      "prepare": 24.16139999999905,
+      "report": 29.553900000002614
+    },
+    "ratio": 2.666272293314018
+  },
+  "peakRSSKiB": 68912
+}

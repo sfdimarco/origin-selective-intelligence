@@ -1,0 +1,100 @@
+{
+  "generalIntelligence": "unproved",
+  "model": "Origin II contact schedule and isolated tape interpreter",
+  "proof": {
+    "statement": "Every starting seed writes a tape that beats every deterministic label-blind predictor on the paired task.",
+    "event": "whole-site replacement before any later edit",
+    "deadlineTicks": 1999172,
+    "cap": 2000000,
+    "attemptBound": 31986742,
+    "certifiedPositions": 184,
+    "retainedRange": [
+      133,
+      144
+    ],
+    "ceiling": 132,
+    "trials": 264,
+    "requiredExecutionInWorld": false,
+    "leanModules": 10,
+    "proofLogSHA256": "eda571a2968d93cd69a8c72f860f93d2588db73261853b77f642a48cb812a374"
+  },
+  "observed": {
+    "seed": 27,
+    "spot": {
+      "site": 129,
+      "tick": 503529,
+      "attempt": 8056464,
+      "code": "6bbaa916a318",
+      "retained": 143,
+      "erased": 0
+    },
+    "checks": 31906348,
+    "checkpoints": 8,
+    "contacts": 15796399,
+    "copies": 7511305,
+    "arms": [
+      {
+        "mode": "normal",
+        "unique": 359272,
+        "above132": 131,
+        "perfect": 0,
+        "best": {
+          "code": "1b8a1562a638",
+          "attempt": 25004813,
+          "site": 1021,
+          "event": "parent",
+          "hits": 160,
+          "tick": 1562801
+        },
+        "erased": 132
+      },
+      {
+        "mode": "inert",
+        "unique": 311955,
+        "above132": 281,
+        "perfect": 0,
+        "best": {
+          "code": "1a3569642928",
+          "attempt": 8624132,
+          "site": 667,
+          "event": "noise",
+          "hits": 145,
+          "tick": 539009
+        },
+        "erased": 132
+      }
+    ],
+    "livePairs": {
+      "pairs": 26870,
+      "correct": 11147,
+      "erasedCorrect": 11124,
+      "paired": 1,
+      "reversed": 1,
+      "pairedLoss": 0
+    },
+    "recall": {
+      "code": "47275a417755",
+      "tick": 863299,
+      "attempt": 13812780,
+      "paid": 6816751,
+      "site": 825,
+      "other": 826,
+      "kind": "parent",
+      "before": "47275a4177b5",
+      "cursor": 1385360484,
+      "correct": 144,
+      "reset": 12
+    }
+  },
+  "differentModel": {
+    "freshIndependentWords": true,
+    "infinite": true,
+    "minimumCredits": 8,
+    "scriptedChecks": 9240,
+    "perTripleBlockProbabilityLowerBound": "2^-781"
+  },
+  "limitations": [
+    "Formal result applies to the modeled generator and isolated VM. Native Lean evaluation is trusted.",
+    "Execution, persistence, incentives and general intelligence do not follow. One powered trajectory and one matched inert control."
+  ]
+}

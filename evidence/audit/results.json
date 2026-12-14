@@ -1,0 +1,134 @@
+{
+  "archiveSHA256": "77d33e46c82079ae561dea1f2c82c155b956057c44e5dd0ba20737678e780967",
+  "matchedReportCount": 32,
+  "matchedReports": [
+    "evidence/0-small-inert-20000.json",
+    "evidence/0-small-normal-20000.json",
+    "evidence/1-small-inert-20000.json",
+    "evidence/1-small-normal-20000.json",
+    "evidence/12012-large-normal-100000.json",
+    "evidence/12012-standard-inert-20000.json",
+    "evidence/12012-standard-noBinding-20000.json",
+    "evidence/12012-standard-noGravity-20000.json",
+    "evidence/12012-standard-normal-1000000.json",
+    "evidence/12012-standard-uniform-20000.json",
+    "evidence/2-small-inert-20000.json",
+    "evidence/2-small-normal-20000.json",
+    "evidence/3-small-inert-20000.json",
+    "evidence/3-small-normal-20000.json",
+    "evidence/4-small-inert-20000.json",
+    "evidence/4-small-normal-20000.json",
+    "evidence/5-small-inert-20000.json",
+    "evidence/5-small-normal-20000.json",
+    "evidence/6-small-inert-20000.json",
+    "evidence/6-small-normal-20000.json",
+    "evidence/7-small-inert-20000.json",
+    "evidence/7-small-normal-20000.json",
+    "evidence/index.json",
+    "evidence/screened-coupled.json",
+    "quantum/evidence/bank.json",
+    "quantum/evidence/branches.json",
+    "quantum/evidence/first-lineage.json",
+    "quantum/evidence/functional.json",
+    "quantum/evidence/persistence.json",
+    "quantum/evidence/sensitivity.json",
+    "quantum/evidence/story.json",
+    "quantum/evidence/survey.json"
+  ],
+  "excludedMetadata": {
+    "evidence/index.json": [
+      "elapsedSeconds",
+      "maxProcessRSSKiB",
+      "sources"
+    ],
+    "quantum/evidence/functional.json": [
+      "inputs"
+    ],
+    "quantum/evidence/branches.json": [
+      "inputs",
+      "source"
+    ],
+    "quantum/evidence/persistence.json": [
+      "model",
+      "seconds",
+      "peakRSSKiB"
+    ],
+    "quantum/evidence/survey.json": [
+      "model"
+    ]
+  },
+  "bytes": {
+    "apps": {
+      "before": 1144883,
+      "after": 281541,
+      "reduction": 0.7540875355822385
+    },
+    "wasm": {
+      "before": 356713,
+      "after": 28041,
+      "reduction": 0.9213905857089593
+    },
+    "uniqueRuntimeWithBinary": {
+      "before": 512607,
+      "after": 196902,
+      "reduction": 0.6158811721260147
+    },
+    "runtimeText": {
+      "before": 155894,
+      "after": 168861,
+      "reduction": -0.08317831346940863
+    },
+    "allSourceText": {
+      "before": 269644,
+      "after": 327963,
+      "reduction": -0.21628146741629695
+    },
+    "Origin.html": {
+      "before": 556363,
+      "after": 118107,
+      "reduction": 0.7877159336620156
+    },
+    "quantum/Quantum.html": {
+      "before": 588520,
+      "after": 163434,
+      "reduction": 0.7222966084415143
+    }
+  },
+  "speedup": {
+    "pairedRecipientCount": 24171.444776547356,
+    "screenAllSteps": 111.3109887529034,
+    "screenStep117": 112.66124754000163,
+    "fullTwoMillionTicks": 2.666272293314018,
+    "median250k": 2.2829587607585826
+  },
+  "checkedScreenSamples": 8939520,
+  "gui": {
+    "chrome": "158.0.8127.108",
+    "reversed": [
+      147,
+      154,
+      155,
+      163
+    ],
+    "center": [
+      0.0005109806661494076,
+      0.0002554903330747038,
+      7.0368787501477676e-37
+    ],
+    "errors": [],
+    "playback": {
+      "from": 1917,
+      "to": 50000,
+      "setting": 100,
+      "elapsedMs": 1220.199999988079,
+      "ticksPerSecond": 39405.83510938351
+    },
+    "originalHash": "62b8b647",
+    "alternate16Hash": "503ee1fc",
+    "stopTick": 8974
+  },
+  "propertyScenarios": 2902,
+  "newLeanStatements": 26,
+  "sourceHalved": false,
+  "fullRun100x": false
+}

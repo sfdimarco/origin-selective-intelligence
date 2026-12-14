@@ -1,0 +1,2446 @@
+{
+  "sources": {
+    "native": "aa2f84199b03d85e69235e409c5ae3465e384fb4788628d9b3165f8341587d78",
+    "script": "ae47d0b8c63cb1de4c41796518dcd7440b13e4c83f3d164282cf570c90c1d044",
+    "garden": "a5c0f1f022d536f48fc0a85222f74b6f9dc840120318ee0322e4ab0da01aa108",
+    "vm": "720b6df92e238d1ee6052b023482a44d6867c769e244d467c77569be858e42ee"
+  },
+  "slowChecks": 327,
+  "counts": {
+    "programs": 69725,
+    "copies": 7511305,
+    "immutable": 69530,
+    "immutableCopies": 7498110,
+    "costly": 51,
+    "above72": 0,
+    "above6": 0,
+    "exact12": 69725,
+    "baseline72": 69725,
+    "flips": 0
+  },
+  "hits": {
+    "72": 69725
+  },
+  "summary": {
+    "possible": 1,
+    "excluded": 130,
+    "unresolved": 0
+  },
+  "possibleControls": [
+    {
+      "code": "2466587a7543",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "531882819b08",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000010",
+      "eligible": null
+    },
+    {
+      "code": "5428b7555bb4",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "5318a14b3123",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "5318a17b3483",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "53187182a45a",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "5318150b9227",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000100000",
+      "eligible": null
+    },
+    {
+      "code": "5318b16a5962",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "531811701197",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000010000",
+      "eligible": null
+    },
+    {
+      "code": "53186a217870",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000001",
+      "eligible": null
+    },
+    {
+      "code": "53181687b07b",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000100",
+      "eligible": null
+    },
+    {
+      "code": "5318169b4009",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000110",
+      "eligible": null
+    },
+    {
+      "code": "531846917b05",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000010",
+      "eligible": null
+    },
+    {
+      "code": "5318607ab969",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000001000000",
+      "eligible": null
+    },
+    {
+      "code": "531878672b74",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "5318a2757128",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "53180bb09355",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000010010000",
+      "eligible": null
+    },
+    {
+      "code": "53180b221692",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000010000000",
+      "eligible": null
+    },
+    {
+      "code": "531856221852",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "53185693194b",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "531846151240",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000001",
+      "eligible": null
+    },
+    {
+      "code": "531871216060",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000101",
+      "eligible": null
+    },
+    {
+      "code": "5318828959a8",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "53183250b684",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000010000",
+      "eligible": null
+    },
+    {
+      "code": "53180513ba61",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000010000000",
+      "eligible": null
+    },
+    {
+      "code": "5318527159b9",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "5318a564a334",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "53158ba84070",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000101",
+      "eligible": null
+    },
+    {
+      "code": "531899721497",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "531588a846a5",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "31587a148232",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "542843690bb6",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000001000",
+      "eligible": null
+    },
+    {
+      "code": "53184309b538",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000100000",
+      "eligible": null
+    },
+    {
+      "code": "53184b626516",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": null
+    },
+    {
+      "code": "531842b88507",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000010",
+      "eligible": null
+    }
+  ],
+  "routes": [
+    {
+      "code": "4b2516120a88",
+      "nodes": 4,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 60,
+      "cost": 780
+    },
+    {
+      "code": "b85343ba618b",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 24
+    },
+    {
+      "code": "9a7395814a92",
+      "nodes": 13,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 276
+    },
+    {
+      "code": "30baa96a506b",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 72,
+      "cost": 132
+    },
+    {
+      "code": "a3b231905984",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 360
+    },
+    {
+      "code": "a750b4051368",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 13,
+      "parity": 77,
+      "cost": 396
+    },
+    {
+      "code": "9395b27a1081",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 135,
+      "recall": 12,
+      "parity": 103,
+      "cost": 696
+    },
+    {
+      "code": "0679a31a8825",
+      "nodes": 13,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 876
+    },
+    {
+      "code": "a62212036a83",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 71,
+      "cost": 864
+    },
+    {
+      "code": "4211a55211a5",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "4ba71b9b1283",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 139,
+      "recall": 0,
+      "parity": 74,
+      "cost": 1056
+    },
+    {
+      "code": "31ba580213a7",
+      "nodes": 13,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 13,
+      "parity": 72,
+      "cost": 276
+    },
+    {
+      "code": "a41aab5bb870",
+      "nodes": 127,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "33a51531b84a",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 0,
+      "parity": 72,
+      "cost": 660
+    },
+    {
+      "code": "abab614b3380",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 60,
+      "cost": 84
+    },
+    {
+      "code": "6364a9278685",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 84,
+      "cost": 1404
+    },
+    {
+      "code": "6416a55bb149",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "6416a55bb143",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "431bab7b0833",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 0,
+      "parity": 60,
+      "cost": 996
+    },
+    {
+      "code": "109ab611aa24",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 132
+    },
+    {
+      "code": "9319316a8978",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 23,
+      "parity": 83,
+      "cost": 1092
+    },
+    {
+      "code": "3ab5bb11b768",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 134,
+      "recall": 12,
+      "parity": 72,
+      "cost": 684
+    },
+    {
+      "code": "1934a0b85164",
+      "nodes": 93,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 134,
+      "recall": 12,
+      "parity": 72,
+      "cost": 12
+    },
+    {
+      "code": "04a690a93947",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 35,
+      "parity": 72,
+      "cost": 564
+    },
+    {
+      "code": "9a613078a09b",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 576
+    },
+    {
+      "code": "41309497a558",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 168
+    },
+    {
+      "code": "4b91291a5153",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 240
+    },
+    {
+      "code": "3104490a5a08",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "912a66ba7387",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 138,
+      "recall": 0,
+      "parity": 60,
+      "cost": 1068
+    },
+    {
+      "code": "43b810a58a30",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 73,
+      "cost": 12
+    },
+    {
+      "code": "942a3b860137",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 135,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "3a3aa1651008",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 720
+    },
+    {
+      "code": "1421ab75a011",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "a40bab153308",
+      "nodes": 2488,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "571b21a85622",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "1b94a96a3208",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 168
+    },
+    {
+      "code": "abb793877750",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 72,
+      "cost": 348
+    },
+    {
+      "code": "a737b8751b58",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 72,
+      "cost": 300
+    },
+    {
+      "code": "45102a127055",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 216
+    },
+    {
+      "code": "6bbaa916a318",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 1008
+    },
+    {
+      "code": "40a5174a4959",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 204
+    },
+    {
+      "code": "40a5174a4954",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 204
+    },
+    {
+      "code": "baa685883881",
+      "nodes": 12,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 1128
+    },
+    {
+      "code": "39931a5249b5",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 276
+    },
+    {
+      "code": "2b6b4a87a435",
+      "nodes": 91,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 62,
+      "cost": 732
+    },
+    {
+      "code": "02a5ab91898a",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "a6a319a15ba5",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "31ba589a43b5",
+      "nodes": 13,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 13,
+      "parity": 72,
+      "cost": 276
+    },
+    {
+      "code": "4ba553174b36",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 336
+    },
+    {
+      "code": "04609ba89677",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 24,
+      "parity": 107,
+      "cost": 948
+    },
+    {
+      "code": "a64b4105b6a9",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 288
+    },
+    {
+      "code": "4a71b0962823",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 135,
+      "recall": 12,
+      "parity": 72,
+      "cost": 720
+    },
+    {
+      "code": "b643b49ab015",
+      "nodes": 5,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 141,
+      "recall": 12,
+      "parity": 72,
+      "cost": 24
+    },
+    {
+      "code": "32b86ab5515a",
+      "nodes": 18,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 12
+    },
+    {
+      "code": "3b4b763641a6",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "9339a691bb16",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "bb926a817423",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 135,
+      "recall": 13,
+      "parity": 75,
+      "cost": 840
+    },
+    {
+      "code": "47275a417755",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 128,
+      "recall": 144,
+      "parity": 144,
+      "cost": 276
+    },
+    {
+      "code": "561b6a220185",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "aa73926a5a28",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 75,
+      "cost": 456
+    },
+    {
+      "code": "409729a552b8",
+      "nodes": 8659,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 0,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "99a1bbb691a0",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "451a52647319",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 288
+    },
+    {
+      "code": "451a52647304",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 288
+    },
+    {
+      "code": "b9a453361394",
+      "nodes": 4,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 22,
+      "parity": 84,
+      "cost": 300
+    },
+    {
+      "code": "0a9a9a368510",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 134,
+      "recall": 12,
+      "parity": 72,
+      "cost": 552
+    },
+    {
+      "code": "a6a9b373b9a5",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "20a563aba685",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 720
+    },
+    {
+      "code": "67a405794584",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 396
+    },
+    {
+      "code": "6a1ba78826ab",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 72,
+      "cost": 12
+    },
+    {
+      "code": "3021b6b835a7",
+      "nodes": 31,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 24
+    },
+    {
+      "code": "641131b43ab8",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 139,
+      "recall": 12,
+      "parity": 71,
+      "cost": 96
+    },
+    {
+      "code": "1a45a1875100",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 576
+    },
+    {
+      "code": "4a58ab118451",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 134,
+      "recall": 12,
+      "parity": 74,
+      "cost": 840
+    },
+    {
+      "code": "39a981304583",
+      "nodes": 1835,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": 1,
+      "transfer": 133,
+      "recall": 0,
+      "parity": 83,
+      "cost": 132
+    },
+    {
+      "code": "7a25a6411438",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 70,
+      "cost": 348
+    },
+    {
+      "code": "34145b76a952",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "34145b76a954",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "34145b76a953",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "4a36747145a3",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 288
+    },
+    {
+      "code": "4a3674714532",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 288
+    },
+    {
+      "code": "ab100b3ba160",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 12
+    },
+    {
+      "code": "ba63ba163a72",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 276
+    },
+    {
+      "code": "a92b81949760",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "0398b362a650",
+      "nodes": 13,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "40a5474b1642",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 71,
+      "cost": 468
+    },
+    {
+      "code": "6b0bb93b19a7",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "4919a07870a6",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 72,
+      "cost": 696
+    },
+    {
+      "code": "0398b362ab50",
+      "nodes": 23,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "0398b362ab51",
+      "nodes": 23,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "0398b362a651",
+      "nodes": 13,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "236a1ba0151a",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 12
+    },
+    {
+      "code": "7a5666612186",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 13,
+      "parity": 72,
+      "cost": 396
+    },
+    {
+      "code": "1b8a1562a638",
+      "nodes": 9,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 160,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "910090aba68b",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 12
+    },
+    {
+      "code": "39b46b4a4237",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 61,
+      "cost": 144
+    },
+    {
+      "code": "3b1b0a628857",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 1008
+    },
+    {
+      "code": "2b3ba4530647",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 264
+    },
+    {
+      "code": "2a1969749150",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 156
+    },
+    {
+      "code": "20a9514b51b9",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 324
+    },
+    {
+      "code": "49156a665523",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 84,
+      "cost": 228
+    },
+    {
+      "code": "61402ba43148",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 576
+    },
+    {
+      "code": "77a03b858483",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 576
+    },
+    {
+      "code": "21b36a8b2528",
+      "nodes": 3,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 134,
+      "recall": 12,
+      "parity": 72,
+      "cost": 936
+    },
+    {
+      "code": "36ba50528846",
+      "nodes": 28,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 660
+    },
+    {
+      "code": "4a57417a0202",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 324
+    },
+    {
+      "code": "3a1b57556b8a",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 60,
+      "cost": 1200
+    },
+    {
+      "code": "1a475a8b8182",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 143,
+      "recall": 12,
+      "parity": 72,
+      "cost": 864
+    },
+    {
+      "code": "1a555166b068",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 576
+    },
+    {
+      "code": "457a60775653",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 84,
+      "cost": 252
+    },
+    {
+      "code": "457a60775654",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 84,
+      "cost": 252
+    },
+    {
+      "code": "3b9a5103b543",
+      "nodes": 4,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "a2b703bb8232",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 1116
+    },
+    {
+      "code": "40a5a56b4515",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 83,
+      "cost": 180
+    },
+    {
+      "code": "6403330a1b87",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "3a254441315a",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 288
+    },
+    {
+      "code": "4abb5075a262",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 82,
+      "cost": 216
+    },
+    {
+      "code": "4abb5075a264",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 82,
+      "cost": 216
+    },
+    {
+      "code": "4abb5075a265",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 82,
+      "cost": 216
+    },
+    {
+      "code": "1667a0045362",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 288
+    },
+    {
+      "code": "4b8a76356212",
+      "nodes": 13,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 24,
+      "parity": 72,
+      "cost": 12
+    },
+    {
+      "code": "aa93511b1a18",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 276
+    },
+    {
+      "code": "329ba4b777a8",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 141,
+      "recall": 12,
+      "parity": 61,
+      "cost": 276
+    },
+    {
+      "code": "7b2599661a52",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "4b29ab394628",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 134,
+      "recall": 13,
+      "parity": 70,
+      "cost": 132
+    },
+    {
+      "code": "3ba77562ba61",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 142,
+      "recall": 12,
+      "parity": 72,
+      "cost": 132
+    },
+    {
+      "code": "360b34b032a8",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 432
+    },
+    {
+      "code": "319451a12045",
+      "nodes": 2,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 144
+    },
+    {
+      "code": "11b76a9180aa",
+      "nodes": 0,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 0
+    },
+    {
+      "code": "43a51b315244",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 145,
+      "recall": 12,
+      "parity": 72,
+      "cost": 264
+    },
+    {
+      "code": "40a510999b31",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 134,
+      "recall": 12,
+      "parity": 72,
+      "cost": 168
+    },
+    {
+      "code": "30a510999b37",
+      "nodes": 1,
+      "outcome": "excluded",
+      "recipient": null,
+      "eligible": 0,
+      "transfer": 133,
+      "recall": 12,
+      "parity": 72,
+      "cost": 276
+    }
+  ],
+  "leaders": [
+    {
+      "code": "531aab5bb874",
+      "nodes": 2048,
+      "outcome": "possible",
+      "recipient": "031aab5bb874",
+      "eligible": 8916100448255,
+      "copies": 31070
+    },
+    {
+      "code": "531856121230",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000001",
+      "eligible": 8916100448255,
+      "copies": 20906
+    },
+    {
+      "code": "531856b21692",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000000000",
+      "eligible": 8916100448255,
+      "copies": 19098
+    },
+    {
+      "code": "531816904376",
+      "nodes": 1,
+      "outcome": "possible",
+      "recipient": "000000010000",
+      "eligible": 8916100448255,
+      "copies": 18858
+    }
+  ],
+  "nearBlank": [
+    {
+      "code": "4b2516120a88",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "b85343ba618b",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "9a7395814a92",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "30baa96a506b",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a3b231905984",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a750b4051368",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "9395b27a1081",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "0679a31a8825",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a62212036a83",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4211a55211a5",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4ba71b9b1283",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "31ba580213a7",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a41aab5bb870",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "33a51531b84a",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "abab614b3380",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "6364a9278685",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "6416a55bb149",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "6416a55bb143",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "431bab7b0833",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "109ab611aa24",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "9319316a8978",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3ab5bb11b768",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1934a0b85164",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "04a690a93947",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "9a613078a09b",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "41309497a558",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4b91291a5153",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3104490a5a08",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "912a66ba7387",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "43b810a58a30",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "942a3b860137",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3a3aa1651008",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1421ab75a011",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a40bab153308",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "571b21a85622",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1b94a96a3208",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "abb793877750",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a737b8751b58",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "45102a127055",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "6bbaa916a318",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "40a5174a4959",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "40a5174a4954",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "baa685883881",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "39931a5249b5",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "2b6b4a87a435",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "02a5ab91898a",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a6a319a15ba5",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "31ba589a43b5",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4ba553174b36",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "04609ba89677",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a64b4105b6a9",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4a71b0962823",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "b643b49ab015",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "32b86ab5515a",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3b4b763641a6",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "9339a691bb16",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "bb926a817423",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "47275a417755",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "561b6a220185",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "aa73926a5a28",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "409729a552b8",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "99a1bbb691a0",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "451a52647319",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "451a52647304",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "b9a453361394",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "0a9a9a368510",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a6a9b373b9a5",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "20a563aba685",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "67a405794584",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "6a1ba78826ab",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3021b6b835a7",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "641131b43ab8",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1a45a1875100",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4a58ab118451",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "39a981304583",
+      "tested": 8119,
+      "success": 1
+    },
+    {
+      "code": "7a25a6411438",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "34145b76a952",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "34145b76a954",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "34145b76a953",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4a36747145a3",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4a3674714532",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "ab100b3ba160",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "ba63ba163a72",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a92b81949760",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "0398b362a650",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "40a5474b1642",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "6b0bb93b19a7",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4919a07870a6",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "0398b362ab50",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "0398b362ab51",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "0398b362a651",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "236a1ba0151a",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "7a5666612186",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1b8a1562a638",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "910090aba68b",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "39b46b4a4237",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3b1b0a628857",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "2b3ba4530647",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "2a1969749150",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "20a9514b51b9",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "49156a665523",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "61402ba43148",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "77a03b858483",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "21b36a8b2528",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "36ba50528846",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4a57417a0202",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3a1b57556b8a",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1a475a8b8182",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1a555166b068",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "457a60775653",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "457a60775654",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3b9a5103b543",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "a2b703bb8232",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "40a5a56b4515",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "6403330a1b87",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3a254441315a",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4abb5075a262",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4abb5075a264",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4abb5075a265",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "1667a0045362",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4b8a76356212",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "aa93511b1a18",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "329ba4b777a8",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "7b2599661a52",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "4b29ab394628",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "3ba77562ba61",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "360b34b032a8",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "319451a12045",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "11b76a9180aa",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "43a51b315244",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "40a510999b31",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "30a510999b37",
+      "tested": 8119,
+      "success": 0
+    },
+    {
+      "code": "531aab5bb874",
+      "tested": 8119,
+      "success": 8119
+    },
+    {
+      "code": "531856121230",
+      "tested": 8119,
+      "success": 8119
+    },
+    {
+      "code": "531856b21692",
+      "tested": 8119,
+      "success": 8119
+    },
+    {
+      "code": "531816904376",
+      "tested": 8119,
+      "success": 8119
+    }
+  ]
+}

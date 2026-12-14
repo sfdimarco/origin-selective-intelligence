@@ -1,0 +1,9 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+lean -j 1 audit/Quantum.lean
+'QuantumAudit.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumAudit.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumAudit.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumAudit.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumAudit.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumAudit.quadrature' does not depend on any axioms
+exit 0
